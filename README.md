@@ -1,5 +1,7 @@
 # Check-lists pour indépendants en Suisse
 
+**Télécharger directement :** [création d'entreprise individuelle](https://github.com/lesclasseurs/checklists-independant-suisse/releases/latest/download/checklist-creation-entreprise-individuelle.md) · [AVS indépendant](https://github.com/lesclasseurs/checklists-independant-suisse/releases/latest/download/checklist-avs-independant.md)
+
 Deux check-lists gratuites, en français, à copier dans Notion, Obsidian, un fichier texte ou à cocher directement sur GitHub :
 
 - [`checklist-creation-entreprise-individuelle.md`](checklist-creation-entreprise-individuelle.md) : devenir indépendant en entreprise individuelle (statut AVS, registre du commerce, TVA, comptabilité, assurances, facturation).
