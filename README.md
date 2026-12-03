@@ -2,6 +2,8 @@
 
 **Télécharger directement :** [création d'entreprise individuelle](https://github.com/lesclasseurs/checklists-independant-suisse/releases/latest/download/checklist-creation-entreprise-individuelle.md) · [AVS indépendant](https://github.com/lesclasseurs/checklists-independant-suisse/releases/latest/download/checklist-avs-independant.md)
 
+Nouveau : [`dossier-bouclement-2026-complet.xlsx`](https://github.com/lesclasseurs/checklists-independant-suisse/raw/main/dossier-bouclement-2026-complet.xlsx), un classeur gratuit de bouclement au 31 décembre 2026 (6 feuilles : avancement, justificatifs, factures ouvertes avec intérêt, inventaire, amortissements).
+
 Deux check-lists gratuites, en français, à copier dans Notion, Obsidian, un fichier texte ou à cocher directement sur GitHub :
 
 - [`checklist-creation-entreprise-individuelle.md`](checklist-creation-entreprise-individuelle.md) : devenir indépendant en entreprise individuelle (statut AVS, registre du commerce, TVA, comptabilité, assurances, facturation).
